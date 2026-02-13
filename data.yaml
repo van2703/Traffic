@@ -1,0 +1,7 @@
+path: D:/Workspace/b2/Intro_to_AI/Traffic/dataset
+
+train: images/train  
+val: images/val   
+test: images/test
+nc: 4
+names: ['bicycle', 'bus', 'car', 'motorcycle']
